@@ -1,7 +1,7 @@
 Hi 👋 My name is Muhammad Hamza
 ===============================
 
-Software Engineer
+Senior Software Engineer
 -----------------
 
 I'm a passionate Senior Software Engineer with 4.5 years of experience building secure, scalable, and high-impact solutions — using Java,
