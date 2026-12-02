@@ -4,7 +4,8 @@ Hi 👋 My name is Muhammad Hamza
 Software Engineer
 -----------------
 
-I'm a passionate software developer with over 3 years of experience, specializing in Core Java, Springboot, full stack development. I have a strong background in building and maintaining complex applications.
+I'm a passionate Senior Software Engineer with 4.5 years of experience building secure, scalable, and high-impact solutions — using Java,
+Spring Boot (Spring MVC, Spring Data JPA, Spring Security), Microservices, and SQL databases. Engineered backend features serving 3M+ users, designed 200+ REST APIs, reduced operational costs by 90%, and enhanced application performance and security through custom authentication workflows.
 
 * 🌍  I'm based in Lahore, Pakistan
 * ✉️  You can contact me at [hamzamalikcs20+github@gmail.com](mailto:hamzamalikcs20+github@gmail.com)
